@@ -1,7 +1,7 @@
 import nextra from 'nextra'
 
 const withNextra = nextra({
-  theme: 'nextra-theme-blog',
+  theme: './lib/blog-theme.js',
   themeConfig: './theme.config.js'
 })
 
