@@ -11,7 +11,9 @@ import 'prismjs/themes/prism-tomorrow.css'
 import '../styles/bg-dots.css'
 // import '../styles/bg-blueprint.css'
 
-const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
+const rawGaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim()
+const GA_MEASUREMENT_ID =
+  rawGaId && /^(G|UA|AW|DC)-[A-Z0-9-]+$/i.test(rawGaId) ? rawGaId : null
 
 export default function Nextra({ Component, pageProps }) {
   const router = useRouter()
@@ -43,7 +45,7 @@ export default function Nextra({ Component, pageProps }) {
         <>
           <Script
             strategy="afterInteractive"
-            src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
+            src={`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_MEASUREMENT_ID)}`}
           />
           <Script
             id="google-analytics"
@@ -53,7 +55,7 @@ export default function Nextra({ Component, pageProps }) {
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){dataLayer.push(arguments);}
                 gtag('js', new Date());
-                gtag('config', '${GA_MEASUREMENT_ID}');
+                gtag('config', ${JSON.stringify(GA_MEASUREMENT_ID)});
               `,
             }}
           />
