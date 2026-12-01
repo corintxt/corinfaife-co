@@ -1,6 +1,6 @@
 ---
 title: Load HTML table into pandas dataframe
-date: 2025-4-23
+date: 2025-04-23
 tag: Python, pandas, HTML
 author: Corin
 ---

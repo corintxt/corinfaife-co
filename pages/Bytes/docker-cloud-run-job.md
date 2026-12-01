@@ -1,6 +1,6 @@
 ---
 title: Deploy Docker container as Cloud Run job
-date: 2025-12-3
+date: 2025-12-03
 tag: docker, gcloud, cloud run
 author: Corin
 ---

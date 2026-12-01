@@ -1,6 +1,6 @@
 ---
 title: Fix YearLocator bug with native matplotlib.plt
-date: 2025-1-16
+date: 2025-01-16
 tag: matplotlib, python, pandas
 author: Corin
 ---

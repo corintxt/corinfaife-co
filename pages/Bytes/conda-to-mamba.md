@@ -1,6 +1,6 @@
 ---
 title: Switch from conda to mamba
-date: 2025-3-17
+date: 2025-03-17
 tag: python, conda, mamba, package management
 author: Corin
 ---

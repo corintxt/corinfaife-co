@@ -1,6 +1,6 @@
 ---
 title: Learning to log
-date: 2025-2-11
+date: 2025-02-11
 description: A description.
 tag: Python, development, logging
 author: Corin

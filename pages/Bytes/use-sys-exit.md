@@ -1,6 +1,6 @@
 ---
 title: Wrap main() in sys.exit() call
-date: 2025-3-03
+date: 2025-03-03
 tag: Python
 author: Corin
 ---

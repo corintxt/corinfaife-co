@@ -1,6 +1,6 @@
 ---
 title: Export matplotlib chart as SVG with text objects
-date: 2025-10-6
+date: 2025-10-06
 tag: Python, matplotlib
 author: Corin
 ---

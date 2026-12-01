@@ -1,6 +1,6 @@
 ---
 title: Use local certificate for SSL verification
-date: 2025-4-4
+date: 2025-04-04
 tag: python, API, SSL
 author: Corin
 ---

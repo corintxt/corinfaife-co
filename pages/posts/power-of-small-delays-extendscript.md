@@ -1,6 +1,6 @@
 ---
 title: ExtendScript and the power of small delays
-date: 2025-5-2
+date: 2025-05-02
 description: Lessons in curbing CPU overload
 tag: JavaScript, ExtendScript, Adobe Illustrator
 author: Corin

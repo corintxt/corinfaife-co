@@ -1,6 +1,6 @@
 ---
 title: Use @ to reference variable in df.query()
-date: 2025-2-5
+date: 2025-02-05
 tag: python, pandas
 author: Corin
 ---

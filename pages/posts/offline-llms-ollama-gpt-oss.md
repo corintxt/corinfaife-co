@@ -1,6 +1,6 @@
 ---
 title: Testing LLMs offline with Ollama
-date: 2025-8-19
+date: 2025-08-19
 description: The pros and cons of gpt-oss:20b
 tag: ai, afp, llm, gpt-oss, OpenAI
 author: Corin

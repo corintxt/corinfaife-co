@@ -1,6 +1,6 @@
 ---
 title: Replace git branch with merge -s ours
-date: 2025-3-11
+date: 2025-03-11
 tag: git
 author: Corin
 ---

@@ -1,6 +1,6 @@
 ---
 title: Use Claude from command line with llm tool
-date: 2025-2-18
+date: 2025-02-18
 tag: command line, Claude, llm, API
 author: Corin
 ---

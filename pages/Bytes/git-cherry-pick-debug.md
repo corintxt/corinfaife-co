@@ -1,6 +1,6 @@
 ---
 title: Use git cherry-pick to find breaking changes
-date: 2025-12-5
+date: 2025-12-05
 tag: git
 author: Corin
 ---

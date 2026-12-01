@@ -1,6 +1,6 @@
 ---
 title: Change Zsh terminal colors
-date: 2025-2-14
+date: 2025-02-14
 tag: command line, zsh
 author: Corin
 ---

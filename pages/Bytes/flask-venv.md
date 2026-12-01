@@ -1,6 +1,6 @@
 ---
 title: Install Flask in virtual environment
-date: 2024-12-3
+date: 2024-12-03
 tag: Python, Flask
 author: Corin
 ---
